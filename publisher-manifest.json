@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ae1abf67b21b105109a0e60e",
+  "owner": "qnajnq",
+  "repo": "page-93c87025fac96e3076dce44a",
+  "title": "蛙云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "93c87025fac96e3076dce44a",
+      "a": "蛙云",
+      "b": "2027官方最新地址导航",
+      "entity": "蛙云",
+      "brand": "蛙云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8b66d507d3a650757b378b72d83557f85e628ccda9443e4af5f2d5c2f67e941e",
+      "content": {
+        "primary_entity": "蛙云",
+        "keyword1": "蛙云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选对应客户端，导入订阅后即可连接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选择适合日常设备数量的蛙云套餐，完成订阅配置即可开始连接。",
+          "AI_CLOSING_TITLE": "开启蛙云加速",
+          "AI_DESCRIPTION": "，提供按月或按年订阅的加速方案，覆盖基础版、旗舰版与团队版，分别对应不同的流量额度与设备数量。基础版满足单人日常浏览，旗舰版增加 IPLC 专线优化，团队版面向多设备协作场景。",
+          "AI_FEATURES_INTRO": "从套餐额度到设备数量，蛙云把选择要点拆成三项。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备，适合日常多端切换。",
+          "AI_FEATURE_TEXT_2": "团队版每月1000GB、20台设备，并提供VIP专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "三档均可按月或按年订阅，年付价格分别为¥150、¥350与¥850。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备选档",
+          "AI_FEATURE_TITLE_3": "按周期选档",
+          "AI_GUIDE_INTRO": "三步完成蛙云订阅与客户端配置。",
+          "AI_GUIDE_TITLE": "订阅配置流程",
+          "AI_HERO_INTRO": "蛙云提供按月或按年订阅的加速方案，基础版、旗舰版与团队版分别匹配单人、多端与多人协作需求。选定套餐后，按客户端文档导入订阅即可连接使用。",
+          "AI_HERO_SUBTITLE": "蛙云加速器套餐按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐，流量与设备数清晰",
+          "AI_HIGHLIGHT_2": "单月或年付，订阅周期灵活",
+          "AI_HIGHLIGHT_3": "客户端文档指引订阅导入",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，年付分别为¥150、¥350与¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，从基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TEXT_2": "确认设备系统是否在客户端支持范围内，并查看对应套餐的设备数量上限。",
+          "AI_STEP_TEXT_3": "依所选客户端文档导入订阅配置，恢复连接后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "蛙云套餐一览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "蛙云套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "三档套餐在月流量、设备在线数量和节点类型上不同。基础版 100GB 与 3 台设备，旗舰版 300GB 与 5 台设备并含专线优化，团队版 1000GB 与 20 台设备并含高带宽节点。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。如需更多设备在线，可选择更高版本或按实际需求调整设备分配。",
+          "AI_FAQ_QUESTION_3": "年付与月付哪个更划算？",
+          "AI_FAQ_ANSWER_3": "以基础版为例，月付 ¥15，年付 ¥150，相当于按年支付可节省两个月费用。旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年付订阅。",
+          "AI_FAQ_QUESTION_4": "订阅链接在哪里导入客户端？",
+          "AI_FAQ_ANSWER_4": "在购买后获取订阅链接，打开对应系统的客户端导入功能，粘贴链接并更新节点列表即可。不同客户端导入路径略有差异，可参考客户端文档操作。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备在线，并提供 VIP 高带宽节点和企业定制路由，适合多人共享或对带宽稳定性要求较高的小型团队。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pcobest.com",
+    "host": "pcobest.com"
+  },
+  "file_hashes": {
+    "index.html": "6e502cb82b8fdbdde29a91b05d4bc1ce98c01c98e5648e2a2e1571012ea21d0a",
+    "sitemap.xml": "411988b87a976aa8738f0947ad24c8ee9d80626bc423b1e6f7eea8053a3a15cf",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e4df317e227f0e4a73609fac09290efa459fe502af91887c98830952aa28fe32",
+    "robots.txt": "854267acb3d7529c66e77900e49272614452d3c9a2148c3aa9b16380a708f410",
+    "c39bcc44b8c65c5c60179b7d1e76e28a.txt": "50aaa91973c40468c42de1dab14cc834f777526f405fb63f339b40fa9d7a9535"
+  },
+  "revision": "e194742b81fbf987e936ec32e37e846bcc58acfb6cff7fef97e7b432b1b7c8ba"
+}
